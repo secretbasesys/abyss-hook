@@ -3434,6 +3434,7 @@ button { font-family: "Noto", sans-serif; }
     setDay: function (dateStr) {
       G.save.day = D.buildDay(dateStr); G.day = G.save.day; G.marketId = G.day.marketId; G.marketId2 = G.day.marketId2; D.save(G.save); UI.refreshPort();
     },
+    resetFps: function () { fps.frames = 0; fps.t0 = performance.now(); fps.val = 60; },
     clearSave: function () { try { localStorage.removeItem(D.SAVE_KEY); } catch (e) { } },
     refresh: function () { UI.refreshTitle(); UI.refreshPort(); },
     startDive: function () { app.startDive(); },
